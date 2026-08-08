@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CodeLens: Dev (frontend + backend)",
+      "type": "npm",
+      "script": "dev",
+      "problemMatcher": [],
+      "isBackground": true,
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "CodeLens: Backend only",
+      "type": "npm",
+      "script": "dev:backend",
+      "problemMatcher": []
+    },
+    {
+      "label": "CodeLens: Frontend only",
+      "type": "npm",
+      "script": "dev:frontend",
+      "problemMatcher": []
+    },
+    {
+      "label": "CodeLens: Test backend",
+      "type": "npm",
+      "script": "test",
+      "problemMatcher": []
+    }
+  ]
+}
